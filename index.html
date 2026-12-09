@@ -2,7 +2,7 @@
 <html lang="pt-PT">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Painel Comercial Cloud</title>
     <!-- "Modo App": ao adicionares esta página ao ecrã principal do
          telemóvel, estas tags fazem-na abrir sem barra de endereço nem
@@ -109,18 +109,18 @@
         }
 
         .resumo-foco .resumo-card { padding: 0; }
-        .resumo-titulo { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-bottom: 10px; }
+        .resumo-titulo { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-bottom: 10px; }
         .resumo-titulo span { color: var(--text); text-transform: none; letter-spacing: 0; }
         .resumo-grid {
             display: flex; flex-wrap: nowrap;
             gap: 6px;
         }
         .resumo-col { display: flex; flex-direction: column; align-items: center; gap: 4px; flex: 1 1 0; min-width: 0; }
-        .resumo-marca { font-size: 0.58rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+        .resumo-marca { font-size: 0.66rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
         .resumo-pill { font-size: 0.76rem; font-weight: 700; border-radius: 7px; padding: 4px 0; width: 100%; text-align: center; line-height: 1.2; }
         .resumo-pill.foco { background: var(--foco-bg); color: var(--foco-color); }
         .resumo-pill.atingido { background: var(--ok-bg); color: var(--ok-color); }
-        .resumo-legenda { display: flex; gap: 16px; margin-top: 10px; font-size: 0.68rem; color: var(--muted); }
+        .resumo-legenda { display: flex; gap: 16px; margin-top: 10px; font-size: 0.7rem; color: var(--muted); }
         .resumo-legenda .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; vertical-align: middle; }
         .resumo-legenda .dot.foco { background: var(--foco-color); }
         .resumo-legenda .dot.atingido { background: var(--ok-color); }
@@ -128,7 +128,7 @@
         @media (min-width: 768px) {
             .resumo-grid { gap: 10px; }
             .resumo-col { flex: 1 1 0; }
-            .resumo-marca { font-size: 0.64rem; }
+            .resumo-marca { font-size: 0.66rem; }
             .resumo-pill { font-size: 0.86rem; padding: 5px 0; }
         }
 
@@ -276,7 +276,7 @@
         .tabela-clientes-picos { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
         .tabela-clientes-picos thead th {
             position: sticky; top: 0; background: var(--card); text-align: left; padding: 10px 20px;
-            font-size: 0.66rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted);
+            font-size: 0.7rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted);
             border-bottom: 1px solid var(--border);
         }
         .tabela-clientes-picos tbody td { padding: 10px 20px; border-bottom: 1px solid var(--border); vertical-align: top; }
@@ -310,7 +310,7 @@
         .picos-progress-fill { height: 100%; background: var(--primary); border-radius: 999px; transition: width .3s ease; }
         .picos-progress-percent-block { text-align: right; flex: 0 0 auto; line-height: 1.15; }
         .picos-progress-percent { font-size: 0.92rem; font-weight: 800; color: var(--text); }
-        .picos-progress-percent-label { font-size: 0.58rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+        .picos-progress-percent-label { font-size: 0.7rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
 
         .picos-edit-grid { display: flex; gap: 8px; margin-bottom: 9px; }
         .picos-edit-field { flex: 1; display: flex; flex-direction: column; gap: 4px; }
@@ -474,9 +474,9 @@
             .picos-sticky-execucao { margin-left: auto; }
         }
         @media (max-width: 400px) {
-            .picos-sticky-bar { font-size: 0.66rem; padding: 7px 10px; gap: 5px; }
-            .picos-sticky-label { font-size: 0.68rem; }
-            .picos-sticky-execucao { font-size: 0.66rem; padding: 3px 7px; }
+            .picos-sticky-bar { font-size: 0.7rem; padding: 7px 10px; gap: 5px; }
+            .picos-sticky-label { font-size: 0.7rem; }
+            .picos-sticky-execucao { font-size: 0.7rem; padding: 3px 7px; }
         }
 
         /* --- Link para o Vendedor / Modo de leitura --- */
@@ -729,7 +729,7 @@
             display: inline-flex; align-items: center; justify-content: center;
             background: var(--ok-bg); color: var(--primary);
             border: 1px solid var(--border);
-            font-size: 0.66rem; font-weight: 800; line-height: 1;
+            font-size: 0.7rem; font-weight: 800; line-height: 1;
         }
         /* Badge com a semana do ciclo (1-4) atualmente selecionada no
            dropdown "Semana" — antes só se via ao abrir o popup nativo. */
@@ -782,7 +782,7 @@
             .filtro-avatar { width: 32px; height: 32px; }
             .filtro-segmento svg { width: 13px; height: 13px; }
             .filtro-semana > svg { display: none; }
-            .filtro-semana-numero { width: 22px; height: 22px; font-size: 0.62rem; }
+            .filtro-semana-numero { width: 22px; height: 22px; font-size: 0.7rem; }
             .filtro-separador { font-size: 0.9rem; }
         }
         @media (min-width: 768px) {
@@ -838,14 +838,14 @@
         @media (max-width: 480px) { .marcas-filtro-header { flex-wrap: wrap; row-gap: 6px; } .marcas-filtro-titulo { flex: 1 1 100%; white-space: normal; } }
         .marcas-filtro-exportar { display: flex; gap: 4px; flex: 0 0 auto; }
         .marcas-filtro-exportar button { display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--border); background: var(--card); color: var(--text);
-            font-size: 0.68rem; font-weight: 800; padding: 4px 9px; border-radius: 999px; cursor: pointer; text-transform: uppercase; }
+            font-size: 0.7rem; font-weight: 800; padding: 4px 9px; border-radius: 999px; cursor: pointer; text-transform: uppercase; }
         .marcas-filtro-exportar button svg { width: 12px; height: 12px; }
         .marcas-filtro-exportar button:disabled { opacity: .4; cursor: not-allowed; }
         .marcas-filtro-exportar button.ativo { background: var(--primary); color: #fff; border-color: var(--primary); }
         /* Vista "Tabela" do filtro de marcas: linhas normais por baixo do cabeçalho preto, texto pequeno e pouca cor */
         .linha-plano td { padding: 7px 6px; vertical-align: middle; }
         .plano-nome { font-weight: 700; font-size: 0.85rem; line-height: 1.2; }
-        .plano-meta { font-size: 0.66rem; color: var(--muted); margin-top: 2px; line-height: 1.25; }
+        .plano-meta { font-size: 0.7rem; color: var(--muted); margin-top: 2px; line-height: 1.25; }
         .linha-plano td.plano-cel { text-align: center; }
         .plano-ok { color: var(--muted); font-size: 0.8rem; }
         .plano-falta { color: #b3261e; font-weight: 700; font-size: 0.72rem; }
@@ -853,11 +853,11 @@
         .linha-plano td.plano-clicavel { cursor: pointer; }
         .linha-plano-filtros td { padding: 6px 5px; background: var(--bg); }
         .linha-plano-filtros input, .linha-plano-filtros select { width: 100%; box-sizing: border-box; font-size: 0.7rem; padding: 4px 3px; border: 1px solid var(--border); border-radius: 6px; background: var(--card); color: var(--text); }
-        .plano-limpar { display: inline-block; margin-top: 4px; font-size: 0.66rem; font-weight: 700; color: var(--primary); background: none; border: none; cursor: pointer; padding: 0; }
+        .plano-limpar { display: inline-block; margin-top: 4px; font-size: 0.7rem; font-weight: 700; color: var(--primary); background: none; border: none; cursor: pointer; padding: 0; }
         .linha-plano-total td { text-align: center; font-weight: 800; font-size: 0.75rem; padding: 8px 6px; border-top: 2px solid var(--border); }
         .linha-plano-total td:first-child { text-align: left; }
         .marcas-filtro-periodo { display: flex; gap: 2px; background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 2px; flex: 0 0 auto; }
-        .marcas-filtro-periodo button { border: none; background: none; color: var(--muted); font-size: 0.68rem; font-weight: 800; padding: 3px 10px; border-radius: 999px; cursor: pointer; text-transform: uppercase; }
+        .marcas-filtro-periodo button { border: none; background: none; color: var(--muted); font-size: 0.7rem; font-weight: 800; padding: 3px 10px; border-radius: 999px; cursor: pointer; text-transform: uppercase; }
         .marcas-filtro-periodo button.ativo { background: var(--primary); color: #fff; }
         .marcas-filtro-contagem { font-size: 0.78rem; font-weight: 700; color: var(--muted); flex: 0 0 auto; white-space: nowrap; }
         .marcas-filtro-editar {
@@ -911,7 +911,7 @@
             border: 1px solid var(--border);
         }
         .marca-chip-logo img { width: 100%; height: 100%; object-fit: cover; }
-        .marca-chip-fallback { font-size: 0.62rem; font-weight: 800; color: var(--muted); }
+        .marca-chip-fallback { font-size: 0.7rem; font-weight: 800; color: var(--muted); }
         .marca-chip-nome { white-space: nowrap; }
         /* Telemóvel: só os logotipos, repartidos pela largura toda — cabem
            todas as marcas sem arrastar para o lado (o nome fica no title). */
@@ -1008,7 +1008,7 @@
         .cliente-meta { display: block; font-size: 0.7rem; font-weight: 600; color: var(--muted); margin-top: 2px; }
         .icone-comprou {
             display: none !important; align-items: center; gap: 3px; margin-left: 6px;
-            font-size: 0.66rem; font-weight: 800; padding: 1px 6px; border-radius: 999px;
+            font-size: 0.7rem; font-weight: 800; padding: 1px 6px; border-radius: 999px;
             vertical-align: middle;
         }
         .icone-comprou.sim { background: var(--ok-bg); color: var(--ok-color); }
@@ -1055,7 +1055,7 @@
         .cell-container { display: flex; align-items: center; gap: 12px; width: 65%; justify-content: flex-end; }
         .icons-row { display: flex; gap: 8px; align-items: center; }
         .icon-disabled { opacity: 0.12; filter: grayscale(100%); }
-        .texto-elegibilidade { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; padding: 3px 7px; border-radius: 6px; white-space: nowrap; }
+        .texto-elegibilidade { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; padding: 3px 7px; border-radius: 6px; white-space: nowrap; }
         .texto-elegibilidade.elegivel { background: var(--vazio-bg); color: var(--muted); }
         .texto-elegibilidade.implementado { background: var(--ok-bg); color: var(--ok-color); }
         
@@ -1078,9 +1078,9 @@
         .selo-colocada { display: inline-flex; align-items: center; justify-content: center; gap: 5px; width: 132px; height: 34px; padding: 6px 10px; border-radius: 20px; background: #e3f3df; color: #1b5e20; border: 1px solid #c5e5bd; font-size: 0.76rem; font-weight: 700; white-space: nowrap; cursor: default; user-select: none; }
         body.dark-mode .selo-colocada { background: #143d1b; color: #9be3a4; border-color: #1f5a2a; }
         .dif-cli-tab { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 2px; }
-        .dif-rot { font-size: 0.64rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+        .dif-rot { font-size: 0.7rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
         /* Selo "costuma comprar": cliente que compra a marca quase todos os meses mas ainda não comprou este mês */
-        .prob-compra { display: inline-flex; align-items: center; gap: 3px; padding: 1px 6px; border-radius: 999px; font-size: 0.66rem; font-weight: 800; line-height: 1.5; font-variant-numeric: tabular-nums; white-space: nowrap; background: rgba(234,179,8,.18); color: #a16207; border: 1px solid rgba(234,179,8,.5); cursor: help; }
+        .prob-compra { display: inline-flex; align-items: center; gap: 3px; padding: 1px 6px; border-radius: 999px; font-size: 0.7rem; font-weight: 800; line-height: 1.5; font-variant-numeric: tabular-nums; white-space: nowrap; background: rgba(234,179,8,.18); color: #a16207; border: 1px solid rgba(234,179,8,.5); cursor: help; }
         .prob-compra.media { background: rgba(234,88,12,.14); color: #c2410c; border-color: rgba(234,88,12,.45); }
         .prob-compra.baixa { background: rgba(220,38,38,.14); color: #b91c1c; border-color: rgba(220,38,38,.45); }
         .btn-visita { display: inline-flex; align-items: center; gap: 5px; align-self: flex-start; padding: 4px 11px; border-radius: 999px; border: 1px solid var(--accent, #16803c); background: transparent; color: var(--accent, #16803c); font-size: 0.72rem; font-weight: 800; cursor: pointer; }
@@ -1111,7 +1111,7 @@
         #modalVisitaChecklist .mv-q { font-size: 0.86rem; line-height: 1.45; }
         body.dark-mode #modalVisitaChecklist .mv-caixa { background: #1f2937; color: #f3f4f6; }
         body.dark-mode #modalVisitaChecklist .mv-topo small { color: #9ca3af; }
-        .selo-registo { display: inline-flex; align-items: center; gap: 3px; margin-left: 8px; padding: 1px 7px 1px 4px; border-radius: 999px; font-size: 0.66rem; font-weight: 800; line-height: 1.5; white-space: nowrap; vertical-align: middle; background: rgba(220,38,38,.12); color: #b91c1c; border: 1px solid rgba(220,38,38,.45); cursor: help; }
+        .selo-registo { display: inline-flex; align-items: center; gap: 3px; margin-left: 8px; padding: 1px 7px 1px 4px; border-radius: 999px; font-size: 0.7rem; font-weight: 800; line-height: 1.5; white-space: nowrap; vertical-align: middle; background: rgba(220,38,38,.12); color: #b91c1c; border: 1px solid rgba(220,38,38,.45); cursor: help; }
         .selo-b2b { padding: 1px 8px; }
         .selo-registo.selo-b2b-sim { background: rgba(22,163,74,.12); color: #15803d; border-color: rgba(22,163,74,.45); }
         body.dark-mode .selo-registo.selo-b2b-sim { background: rgba(74,222,128,.16); color: #86efac; border-color: rgba(74,222,128,.5); }
@@ -1126,7 +1126,7 @@
         body.dark-mode .prob-compra.baixa { background: rgba(248,113,113,.18); color: #fca5a5; border-color: rgba(248,113,113,.5); }
         .dif-cli-card { display: none; }
         @media (max-width: 767px) { .dif-cli-card { display: inline-flex; margin-left: 8px; } .dif-cli-tab { display: none; } }
-        .quebra-vol { font-weight: 700; font-size: 0.68rem; margin-top: 2px; color: #cbd5e1; text-transform: none; }
+        .quebra-vol { font-weight: 700; font-size: 0.7rem; margin-top: 2px; color: #cbd5e1; text-transform: none; }
         .quebra-vol.neg { color: #f87171; }
         .quebra-vol.pos { color: #4ade80; }
         .btn-estado.semresposta { background-color: #eef2ff; color: #4338ca; border: 1px dashed #a5b4fc; }
@@ -1145,11 +1145,11 @@
         body.modo-vendedor-view .modo-marca-toggle,
         body.acesso-utilizador .modo-marca-toggle { display: none !important; }
 
-        .badge-colocou { font-size: 0.68rem; font-weight: 700; padding: 3px 8px; border-radius: 10px; white-space: nowrap; text-align: center; }
+        .badge-colocou { font-size: 0.7rem; font-weight: 700; padding: 3px 8px; border-radius: 10px; white-space: nowrap; text-align: center; }
         .badge-colocou.sim { background-color: var(--ok-bg); color: var(--ok-color); }
         .badge-colocou.nao { background-color: var(--vazio-bg); color: var(--vazio-color); }
         /* Aviso de qualidade da Barril: comprou menos que o mínimo de barris */
-        .aviso-falta-barris { font-size: 0.68rem; font-weight: 800; padding: 3px 8px; border-radius: 10px; white-space: normal; text-align: center; line-height: 1.25;
+        .aviso-falta-barris { font-size: 0.7rem; font-weight: 800; padding: 3px 8px; border-radius: 10px; white-space: normal; text-align: center; line-height: 1.25;
             background-color: var(--negociado-bg); color: var(--negociado-color); }
         /* Quality (ficheiro "Quality"): marca foco + barris comprados na coluna Barril, por baixo do botão/Colocada */
         .aviso-falta-barris.quality-foco { background-color: #eef2f5; color: #52606d; }
@@ -1254,7 +1254,7 @@
         .modal-body { padding: 20px; overflow-y: auto; flex: 1; }
         .range-section { margin-bottom: 20px; background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 15px; }
         .range-title { font-size: 1.1rem; color: var(--primary); border-bottom: 2px solid var(--border); padding-bottom: 8px; margin-bottom: 15px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
-        .badge-negociado-modal { font-size: 0.65rem; background: var(--negociado-bg); color: var(--negociado-color); padding: 3px 6px; border-radius: 6px; }
+        .badge-negociado-modal { font-size: 0.7rem; background: var(--negociado-bg); color: var(--negociado-color); padding: 3px 6px; border-radius: 6px; }
         .product-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px dashed var(--border); }
         .product-row:last-child { border-bottom: none; padding-bottom: 0; }
         
@@ -1439,6 +1439,179 @@ body.dark-mode #consultaSemana{background:#3a2f12;border-color:#6b5420;color:#f1
 .pp-r .on.nv{background:var(--foco-bg);color:var(--foco-color);border-color:var(--foco-color)}
 #prospOverlay{position:fixed;inset:0;z-index:2147483000;background:var(--bg);display:none}#prospOverlay iframe{width:100%;height:100%;border:0}
 </style>
+<style id="ui-moderno-2026">
+/* ===== Atualização visual (telemóvel e tablet) =====
+   Este bloco vem DEPOIS de todos os outros estilos e só sobrepõe o aspeto:
+   a lógica (JavaScript) não foi alterada. Para voltar atrás basta apagar
+   este bloco <style id="ui-moderno-2026">. */
+:root { --raio-cartao: 16px; --sombra-cartao: 0 1px 2px rgba(11,12,16,.04), 0 8px 20px -14px rgba(11,12,16,.20); }
+
+/* Letra do sistema (a "Inter" estava declarada mas nunca era carregada) */
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+
+/* Zonas seguras (entalhe / barra de estado / gestos) */
+body {
+    padding-top: calc(12px + env(safe-area-inset-top, 0px));
+    padding-left: max(12px, env(safe-area-inset-left, 0px));
+    padding-right: max(12px, env(safe-area-inset-right, 0px));
+}
+@media (min-width: 768px) {
+    body { padding-top: calc(24px + env(safe-area-inset-top, 0px)); padding-left: max(24px, env(safe-area-inset-left, 0px)); padding-right: max(24px, env(safe-area-inset-right, 0px)); }
+}
+
+/* Deslocação mais suave: o scroll-snap obrigatório fazia a página "saltar" */
+html { scroll-snap-type: y proximity; }
+@media (min-width: 1024px) { html { scroll-snap-type: none; } }
+
+/* Cartões mais leves (cabeçalho, ações, filtros) */
+header, .actions-card { border-radius: var(--raio-cartao); box-shadow: var(--sombra-cartao); }
+
+/* Feedback ao toque */
+.btn-estado, .btn-visita, .btn-argumentario, .tab-btn, .btn-action, .btn-cart, .btn-sync-titulo, .marca-chip { transition: transform .12s ease, background-color .15s ease, filter .15s ease; -webkit-tap-highlight-color: transparent; }
+.btn-estado:active, .btn-visita:active, .btn-argumentario:active, .tab-btn:active, .btn-action:active, .btn-cart:active, .btn-sync-titulo:active { transform: scale(.97); }
+.btn-sync-titulo { min-width: 40px; min-height: 40px; }
+
+/* ===== Cartão do cliente (telemóvel e tablet) ===== */
+.ba-ico { font-size: 1rem; line-height: 1; }
+@media (max-width: 1023px) {
+    thead { display: none; }
+    table, tbody { display: block; width: 100%; max-width: 100%; }
+    tbody tr {
+        display: flex; flex-direction: column; width: 100%; max-width: 100%; overflow: hidden;
+        background: var(--card); margin-bottom: 14px; padding: 14px 16px;
+        border: 1px solid var(--border); border-radius: var(--raio-cartao); box-shadow: var(--sombra-cartao);
+        scroll-snap-stop: normal;
+    }
+    tbody tr.linha-cliente-em-foco { border: 2px solid var(--foco-color); box-shadow: 0 6px 18px -10px rgba(37,99,235,.45); }
+    tbody td { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-width: 0; padding: 9px 0; text-align: left; border-bottom: 1px solid var(--border); }
+    tbody td:last-child { border-bottom: none; }
+    tbody td:empty { display: none; }
+    tbody td:not(:first-child)::before { content: attr(data-label); font-weight: 600; color: var(--text); font-size: .95rem; }
+    .cell-container { flex-direction: row; width: auto; flex: 1 1 auto; min-width: 0; justify-content: flex-end; gap: 8px; }
+    .btn-estado { height: 40px; }
+    /* Bola e bandeira ficam sempre encostadas ao botão (alinhadas em todas as marcas);
+       o aviso de Quality (Barril) e o selo "x/12" passam para ANTES delas. */
+    .icons-row { display: contents; }
+    .cell-container .aviso-falta-barris, .cell-container .prob-compra { order: -2; }
+    .cell-container .btn-estado, .cell-container .selo-colocada { order: 2; }
+    .dif-cli-card { display: inline-flex; margin-left: 8px; }
+    .dif-cli-tab { display: none; }
+    .cell-container .btn-estado, .cell-container .selo-colocada { min-height: 40px; }
+
+    /* O 1.º bloco (nome + ações) é "desmontado" para o nome ficar no topo e as ações no rodapé */
+    tbody td.td-cli { display: contents; }
+    .td-cli > .cli-wrap { display: contents !important; }
+    .cli-nome { order: -5; font-weight: 800; font-size: 1.1rem; color: var(--accent); padding-bottom: 10px; margin-bottom: 4px; border-bottom: 1px solid var(--border); }
+    .acoes-visita {
+        order: 50; width: 100%; align-self: stretch; margin-top: 10px; padding-top: 12px;
+        border-top: 1px solid var(--border);
+        display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+    }
+    .acoes-visita .btn-visita, .acoes-visita .btn-argumentario {
+        flex-direction: column; justify-content: center; align-self: stretch; gap: 3px; height: 54px; min-width: 0;
+        padding: 6px 4px; border-radius: 12px; font-size: .75rem; font-weight: 700; line-height: 1.1;
+        border: 1px solid var(--border-strong, var(--border)); background: var(--card); color: var(--text);
+    }
+    .acoes-visita .btn-visita:hover, .acoes-visita .btn-argumentario:hover { background: var(--vazio-bg); }
+    .ba-ico { font-size: 1.25rem; }
+    .btn-cartaz svg { width: 20px; height: 20px; }
+    .acoes-visita + div { order: 51; width: 100%; margin-top: 8px; }
+    .acoes-visita + div .btn-cart { width: 100%; justify-content: center; height: 44px; font-size: .9rem; }
+}
+
+/* Telemóvel: cartão anterior (mantém a ordem invertida original) e cartões fora de foco menos "apagados" */
+@media (max-width: 767px) {
+    tbody tr.linha-cliente-anterior-imediato .acoes-visita + div { order: -7; }
+    tbody tr.linha-cliente-anterior-imediato .acoes-visita { order: -6; margin-top: 0; margin-bottom: 0; padding-top: 10px; border-top: none; }
+    tbody tr.linha-cliente-fora-foco { opacity: .62; }
+    tbody tr.linha-cliente-fora-foco td:not(:first-child) { visibility: visible; }
+}
+
+/* Tablet (768-1023px): cartões em 2 colunas em vez de tabela larga e vazia */
+@media (min-width: 768px) and (max-width: 1023px) {
+    tbody { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; }
+    tbody tr { margin-bottom: 0; scroll-snap-align: none; }
+    tbody tr:has(> td[colspan]) { grid-column: 1 / -1; display: block; box-shadow: none; border-style: dashed; }
+    tbody tr:has(> td[colspan]) td { display: block; text-align: center; border-bottom: none; }
+    tbody tr.linha-cliente-fora-foco { opacity: 1; }
+    tbody tr.linha-cliente-fora-foco td:not(:first-child) { visibility: visible; }
+    tbody tr.linha-cliente-anterior-imediato { flex-direction: column; }
+    tbody tr.linha-cliente-em-foco { border: 1px solid var(--border); box-shadow: var(--sombra-cartao); }
+    .cell-container .btn-estado, .cell-container .selo-colocada { flex: 0 0 auto; }   /* botão com largura fixa: bola/bandeira alinhadas */
+}
+
+/* PC: o botão do cartaz continua só com o ícone, como antes */
+@media (min-width: 1024px) {
+    .btn-cartaz .ba-txt { display: none; }
+    .ba-ico { font-size: .72rem; }
+}
+
+/* ===== Rodapé fixo (pesquisa + dias): claro, translúcido, botões maiores ===== */
+body .bottom-dock {
+    background: color-mix(in srgb, var(--card) 92%, transparent);
+    -webkit-backdrop-filter: saturate(1.4) blur(14px); backdrop-filter: saturate(1.4) blur(14px);
+    border-top: 1px solid var(--border); box-shadow: 0 -8px 24px -16px rgba(11,12,16,.25);
+    padding-left: max(12px, env(safe-area-inset-left, 0px)); padding-right: max(12px, env(safe-area-inset-right, 0px));
+}
+body .bottom-dock .search-row input {
+    height: 42px; padding-top: 0; padding-bottom: 0; border-radius: 999px;
+    background: var(--vazio-bg); border: 1px solid var(--border); color: var(--text); font-size: .9rem;
+}
+body .bottom-dock .search-row input::placeholder { color: var(--muted); }
+body .bottom-dock .search-row input:focus { border-color: var(--primary); background: var(--card); }
+body .bottom-dock .search-icon { fill: var(--muted); }
+body .bottom-dock .tab-btn {
+    min-height: 42px; border-radius: 999px; background: var(--vazio-bg); border: 1px solid transparent;
+    color: var(--muted); font-weight: 700;
+}
+body .bottom-dock .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+/* ===== Janelas (modais) como folha vinda de baixo, no telemóvel ===== */
+/* Modo escuro: o verde fica claro, por isso o texto dos botões a verde passa a escuro (contraste) */
+body.dark-mode .acoes-visita + div .btn-cart, body.dark-mode .bottom-dock .tab-btn.active { color: #04210c; }
+@keyframes folhaSobe { from { transform: translateY(28px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (max-width: 639px) {
+    .modal-foco-overlay { align-items: flex-end; padding: 0; }
+    .modal-foco-box { max-width: none !important; border-radius: 20px 20px 0 0; max-height: 88vh; max-height: 88dvh; padding-bottom: env(safe-area-inset-bottom, 0px); }
+    .modal-foco-box::before { content: ""; display: block; width: 38px; height: 4px; border-radius: 2px; background: var(--border); margin: 8px auto 0; }
+    .modal-foco-overlay.aberto .modal-foco-box { animation: folhaSobe .2s ease-out; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .modal-foco-overlay.aberto .modal-foco-box { animation: none; }
+    .btn-estado, .btn-visita, .btn-argumentario, .tab-btn, .btn-action, .btn-cart, .btn-sync-titulo { transition: none; }
+    html { scroll-behavior: auto; }
+}
+</style>
+<style id="filtros-recolhiveis">
+.filtros-toggle { display: none; }
+@media (max-width: 1023px) {
+    .filtros-toggle {
+        display: flex; align-items: center; gap: 10px; width: 100%; min-height: 46px; margin: 0 0 8px; padding: 8px 14px;
+        font: inherit; font-size: .9rem; color: var(--text); text-align: left; cursor: pointer;
+        background: var(--card); border: 1px solid var(--border); border-radius: var(--raio-cartao, 16px);
+        box-shadow: var(--sombra-cartao, 0 1px 3px rgba(11,12,16,.05)); -webkit-tap-highlight-color: transparent;
+    }
+    .filtros-toggle:active { transform: scale(.99); }
+    .filtros-toggle .ft-ico { color: var(--primary); flex: none; }
+    .filtros-toggle .ft-rot { font-weight: 800; flex: none; }
+    .filtros-toggle .ft-resumo { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); font-weight: 600; font-size: .85rem; }
+    .filtros-toggle .ft-badge { flex: none; min-width: 22px; height: 22px; padding: 0 7px; border-radius: 999px; background: var(--primary); color: #fff; font-size: .75rem; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; }
+    .filtros-toggle .ft-badge[hidden] { display: none; }
+    .filtros-toggle .ft-chev { flex: none; color: var(--muted); transition: transform .18s ease; transform: rotate(180deg); }
+    html.filtros-recolhidos .filtros-toggle .ft-chev { transform: none; }
+    html.filtros-recolhidos .filtro-principal-bar,
+    html.filtros-recolhidos .filters-grid { display: none !important; }
+    .filtros-toggle .ft-resumo:empty { display: none; }
+}
+body.dark-mode .filtros-toggle .ft-badge { color: #04210c; }
+@media (prefers-reduced-motion: reduce) { .filtros-toggle .ft-chev { transition: none; } }
+</style>
+<script>
+/* Filtros recolhíveis (telemóvel/tablet): por defeito recolhidos; a escolha fica guardada. */
+(function(){ var r = document.documentElement; try { if (localStorage.getItem('painelcomercial_filtros_recolhidos_v1') !== '0') r.classList.add('filtros-recolhidos'); } catch(e) { r.classList.add('filtros-recolhidos'); } })();
+</script>
+
+
 </head>
 <body>
 
@@ -1690,6 +1863,13 @@ body.dark-mode #consultaSemana{background:#3a2f12;border-color:#6b5420;color:#f1
         </div>
     </div>
 
+    <button type="button" class="filtros-toggle" id="btnFiltrosToggle" aria-expanded="false" onclick="alternarFiltrosRecolhiveis_()">
+        <svg class="ft-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/></svg>
+        <span class="ft-rot">Filtros</span>
+        <span class="ft-resumo" id="ftResumo"></span>
+        <span class="ft-badge" id="ftBadge" hidden></span>
+        <svg class="ft-chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
     <div class="filtro-principal-bar">
         <div class="filtro-segmento filtro-gestor">
             <span class="filtro-avatar" id="avatarGestor"></span>
@@ -2944,6 +3124,7 @@ function ehCabecalhoComprouMes_(header) {
     /** Posição (nas marcas visíveis) da coluna Barril, quando a vista Tabela mostra a coluna Quality ao lado dela; -1 se não há. */
     function indiceColunaQualityPlano_() {
         if (!VISTA_TABELA_MARCAS_ || !MARCAS_FILTRO_SELECIONADAS_.length) return -1;
+        if (MARCAS_FILTRO_PERIODO_ === 'ano') return -1;   // no planeamento do Ano o Quality não aparece
         if (!(DADOS_PICOS_ && DADOS_PICOS_['__qualityFoco'])) return -1;
         return marcasVisiveis_().findIndex(m => /barril/i.test(String(m)));
     }
@@ -5671,12 +5852,12 @@ function ehCabecalhoComprouMes_(header) {
                     ? `<span class="selo-registo selo-b2b selo-b2b-sim" title="Comprou B2B (ficheiro b2bmensal)">Comprou B2B</span>`
                     : `<span class="selo-registo selo-b2b" title="Ainda não comprou B2B (ficheiro b2bmensal)">Sem compras B2B</span>`)
                 : (b2bNao_ ? `<span class="selo-registo selo-b2b" title="Cliente sem B2B">S/c B2B</span>` : '');
-            let html = `<td>
-                <div style="display: flex; flex-direction: column; gap: 8px;">
-                    <div>${nomeClienteAcao}${registoHtml}${eazleHtml}${b2bHtml}${numeroMeta}${diaMeta}</div>
-                    <div class="acoes-visita"><button class="btn-visita" onclick="event.stopPropagation(); abrirChecklistVisita_(${JSON.stringify(String(item.cliente || '')).replace(/"/g, '&quot;')}, ${JSON.stringify(String(item.numero || '')).replace(/"/g, '&quot;')})">📋 Visita</button>
-                        <a class="btn-argumentario" href="#" onclick="event.stopPropagation(); abrirArgumentario_(event); return false;">📄 Argumentário</a>
-                        <a class="btn-argumentario btn-cartaz" href="#" title="Cartaz de promoções" aria-label="Cartaz de promoções" onclick="event.stopPropagation(); abrirCartaz_(event); return false;"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 7.5l1.2 2.4 2.6.4-1.9 1.8.5 2.6-2.4-1.3-2.4 1.3.5-2.6-1.9-1.8 2.6-.4z"/></svg></a></div>
+            let html = `<td class="td-cli">
+                <div class="cli-wrap" style="display: flex; flex-direction: column; gap: 8px;">
+                    <div class="cli-nome">${nomeClienteAcao}${registoHtml}${eazleHtml}${b2bHtml}${numeroMeta}${diaMeta}</div>
+                    <div class="acoes-visita"><button class="btn-visita" onclick="event.stopPropagation(); abrirChecklistVisita_(${JSON.stringify(String(item.cliente || '')).replace(/"/g, '&quot;')}, ${JSON.stringify(String(item.numero || '')).replace(/"/g, '&quot;')})"><span class="ba-ico">📋</span><span class="ba-txt">Visita</span></button>
+                        <a class="btn-argumentario" href="#" onclick="event.stopPropagation(); abrirArgumentario_(event); return false;"><span class="ba-ico">📄</span><span class="ba-txt">Argumentário</span></a>
+                        <a class="btn-argumentario btn-cartaz" href="#" title="Cartaz de promoções" aria-label="Cartaz de promoções" onclick="event.stopPropagation(); abrirCartaz_(event); return false;"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 7.5l1.2 2.4 2.6.4-1.9 1.8.5 2.6-2.4-1.3-2.4 1.3.5-2.6-1.9-1.8 2.6-.4z"/></svg><span class="ba-txt">Cartaz</span></a></div>
                     ${botaoEncomendarHtml}
                 </div>
             </td>`;
@@ -7018,7 +7199,7 @@ function ehCabecalhoComprouMes_(header) {
         const marcasCols = marcasVisiveis_().filter(m => MARCAS_FILTRO_SELECIONADAS_.includes(m));
         const nomeCol = m => /^gfa$/i.test(String(m).trim()) ? 'Garrafa' : m;
         const txtEstado = e => e === 'comprou' ? 'Comprou' : (e === 'colocar' ? 'Falta' : '');
-        const temQuality_ = dados.some(x => x.quality);
+        const temQuality_ = MARCAS_FILTRO_PERIODO_ !== 'ano' && dados.some(x => x.quality);   // no Ano não leva Quality
         const temAssin_ = dados.some(x => (x.assinaladas || []).length);
         const idxBarril = marcasCols.findIndex(m => /barril/i.test(String(m)));
         const qualNaColuna_ = temQuality_ && idxBarril >= 0;
@@ -7080,7 +7261,7 @@ function ehCabecalhoComprouMes_(header) {
     // ---- Filtros por coluna da vista Tabela ----
     function filtrosPlanoAtivos_() {
         const f = FILTROS_PLANO_;
-        return !!(f.texto || f.quality || Object.keys(f.marcas).some(m => f.marcas[m]));
+        return !!(f.texto || (f.quality && MARCAS_FILTRO_PERIODO_ !== 'ano') || Object.keys(f.marcas).some(m => f.marcas[m]));
     }
     function passaFiltrosPlano_(x) {
         const f = FILTROS_PLANO_;
@@ -7096,7 +7277,7 @@ function ehCabecalhoComprouMes_(header) {
             if (v === 'ok' && e !== 'comprou') return false;
             if (v === 'marcada' && !(x.assinaladas || []).includes(m)) return false;
         }
-        if (f.quality) {
+        if (f.quality && MARCAS_FILTRO_PERIODO_ !== 'ano') {
             const q = x.quality && !x.quality.semRegisto ? x.quality.q : null;
             if (f.quality === 'abaixo' && !(q !== null && q < META_BARRIS_QUALITY_)) return false;
             if (f.quality === 'cumpre' && !(q !== null && q >= META_BARRIS_QUALITY_)) return false;
@@ -8181,6 +8362,54 @@ var mudarDiaOrig_;
     }, {passive:true});
     window.addEventListener('resize', atualizarBotaoTopo, {passive:true});
     atualizarBotaoTopo();
+})();
+</script>
+<script>
+/* Filtros recolhíveis: resumo do que está escolhido + abrir/fechar. Só mexe na apresentação. */
+(function(){
+    var CH = 'painelcomercial_filtros_recolhidos_v1';
+    var root = document.documentElement;
+    function el(id){ return document.getElementById(id); }
+    function textoSel(id){
+        var sel = el(id); if (!sel || !sel.options || sel.selectedIndex < 0) return '';
+        return (sel.options[sel.selectedIndex].text || '').trim();
+    }
+    function atualizarResumo(){
+        var resumo = el('ftResumo'), badge = el('ftBadge'); if (!resumo) return;
+        var gestor = textoSel('comercialSelect').split(' ')[0];
+        var mSem = textoSel('semanaSelect').match(/\d+/); var semana = mSem ? 'Sem ' + mSem[0] : '';
+        var vend = el('vendedorSelect') && el('vendedorSelect').value ? textoSel('vendedorSelect') : '';
+        var prosp = (el('valorProspFiltro') && el('valorProspFiltro').textContent || '').trim();
+        var marcas = (el('marcasFiltroContagem') && el('marcasFiltroContagem').textContent || '').trim();
+        var partes = [gestor, semana, vend].filter(Boolean);
+        resumo.textContent = partes.join(' · ');
+        var n = 0;
+        if (vend) n++;
+        if (prosp && prosp !== 'Todas') n++;
+        if (marcas && marcas !== 'Todas') n++;
+        if (badge) { badge.hidden = n === 0; badge.textContent = String(n); badge.setAttribute('aria-label', n + ' filtros ativos'); }
+    }
+    function pintar(){
+        var b = el('btnFiltrosToggle'); if (!b) return;
+        var aberto = !root.classList.contains('filtros-recolhidos');
+        b.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+        atualizarResumo();
+    }
+    window.alternarFiltrosRecolhiveis_ = function(){
+        var recolher = !root.classList.contains('filtros-recolhidos');
+        root.classList.toggle('filtros-recolhidos', recolher);
+        try { localStorage.setItem(CH, recolher ? '1' : '0'); } catch(e) {}
+        pintar();
+        /* Ao abrir, avisa o resto da página para recalcular larguras (carrossel de marcas, dock) */
+        if (!recolher) setTimeout(function(){ window.dispatchEvent(new Event('resize')); }, 30);
+    };
+    function agendar(){ setTimeout(atualizarResumo, 60); }
+    ['comercialSelect','semanaSelect','vendedorSelect'].forEach(function(id){ var e = el(id); if (e) e.addEventListener('change', agendar); });
+    document.addEventListener('click', function(ev){
+        if (ev.target && ev.target.closest && ev.target.closest('.filters-grid, #filtroProsp')) agendar();
+    }, true);
+    setInterval(atualizarResumo, 2000);
+    pintar();
 })();
 </script>
 </body>
